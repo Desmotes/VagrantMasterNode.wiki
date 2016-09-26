@@ -1,11 +1,10 @@
-Welcome to the VagrantMasterNode wiki!
+# Welcome to the VagrantMasterNode wiki!
 
-First step for desmotes deployment is to install and configure the mariadb.
+## First step for desmotes deployment is to install and configure the mariadb.
 
-Initial table *users*
+### Initial table *users*
 
-'''
-mysql -u root -p
+`mysql -u root -p<db_pass>`
 
-CREATE DATABASE users;
-''' 
+`CREATE DATABASE users;`
+
