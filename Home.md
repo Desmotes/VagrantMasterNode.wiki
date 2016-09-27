@@ -2,9 +2,18 @@
 
 ## First step for desmotes deployment is to install and configure the mariadb.
 
-### Initial table *users*
-
 `mysql -u root -p<db_pass>`
 
-`CREATE DATABASE users;`
+### Create Database *desmotes*
+
+`CREATE DATABASE desmotes;`
+
+### Initial table *users*
+
+`CREATE TABLE users (
+     id INT NOT NULL AUTO_INCREMENT,
+     username VARCHAR(255) NOT NULL,
+     password VARCHAR(255) NOT NULL,
+     PRIMARY KEY (id)
+);`
 
