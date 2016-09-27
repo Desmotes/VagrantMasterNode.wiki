@@ -1,1 +1,1 @@
-mariadb server
+[MariaDB Configuration](https://github.com/Desmotes/VagrantMasterNode/wiki/MariaDB)
